@@ -18,7 +18,7 @@ Contact: [nunnologan@gmail.com](mailto:nunnologan@gmail.com)
 ## Education
 
 **University of New Mexico (UNM)**
-- M.S. in Computer Science (Aug 2026 – May 2027)
+- M.S. in Computer Science, GPA: 4.0 (Aug 2026 – May 2027)
 - B.S. in Computer Science, GPA: 3.9, *Summa Cum Laude* (Aug 2022 – May 2026)
 
 ## Projects
